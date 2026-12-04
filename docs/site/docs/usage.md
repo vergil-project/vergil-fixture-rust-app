@@ -17,6 +17,7 @@ vergil-fixture-rust-app <COMMAND>
 | [`median NUMBERS...`](#median) | the median of the integers, rounded toward zero |
 | [`distinct [NUMBERS]...`](#distinct) | how many different integers were given |
 | [`evens [NUMBERS]...`](#evens) | how many of the integers are even |
+| [`odds [NUMBERS]...`](#odds) | how many of the integers are odd |
 | [`mode NUMBERS...`](#mode) | the most common of the integers, the smallest on a tie |
 | [`info`](#info) | the program's name and version as JSON |
 
@@ -225,6 +226,19 @@ arguments it prints `0`.
 $ vergil-fixture-rust-app evens 2 -4 7 9
 2
 $ vergil-fixture-rust-app evens
+0
+```
+
+## odds
+
+Prints how many of the integers it was given are odd, which are 64-bit
+signed integers. Negative numbers need no `--`, so `-3` is odd, and with no
+arguments it prints `0`.
+
+```console
+$ vergil-fixture-rust-app odds 2 -3 7 9
+3
+$ vergil-fixture-rust-app odds
 0
 ```
 

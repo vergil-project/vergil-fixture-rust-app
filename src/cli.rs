@@ -3,7 +3,7 @@
 use clap::{Parser, Subcommand};
 
 use crate::commands::{
-    count, distinct, evens, greet, max, mean, median, min, mode, product, range, sum,
+    count, distinct, evens, greet, max, mean, median, min, mode, odds, product, range, sum,
 };
 
 /// The parsed command line.
@@ -40,6 +40,8 @@ pub enum Command {
     Distinct(distinct::Args),
     /// Print how many of NUMBERS are even (0 when none are given).
     Evens(evens::Args),
+    /// Print how many of NUMBERS are odd (0 when none are given).
+    Odds(odds::Args),
     /// Print the most common of NUMBERS, the smallest on a tie (an error when none are given).
     Mode(mode::Args),
     /// Print the program's name and version as JSON.
@@ -128,6 +130,12 @@ mod tests {
     fn parses_evens_with_negative_numbers() {
         let command = parse(&["evens", "-4", "2"]);
         assert!(matches!(command, Command::Evens(args) if args.numbers == [-4, 2]));
+    }
+
+    #[test]
+    fn parses_odds_with_negative_numbers() {
+        let command = parse(&["odds", "-4", "2"]);
+        assert!(matches!(command, Command::Odds(args) if args.numbers == [-4, 2]));
     }
 
     #[test]
