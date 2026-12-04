@@ -55,7 +55,7 @@ mod tests {
 
     #[test]
     fn tells_the_bounds_apart() {
-        assert_eq!(count_odd(&[i64::MIN, i64::MAX, 0]), 2);
+        assert_eq!(count_odd(&[i64::MIN, i64::MAX, 0]), 1);
     }
 
     #[test]
