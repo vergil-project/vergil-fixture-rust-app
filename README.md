@@ -23,7 +23,7 @@ adds one small increment.
 
 ## Overview
 
-The program, `vergil-fixture-rust-app`, has thirteen subcommands:
+The program, `vergil-fixture-rust-app`, has fourteen subcommands:
 
 | Command | Prints |
 |---|---|
