@@ -23,7 +23,7 @@ adds one small increment.
 
 ## Overview
 
-The program, `vergil-fixture-rust-app`, has thirteen subcommands:
+The program, `vergil-fixture-rust-app`, has fourteen subcommands:
 
 | Command | Prints |
 |---|---|
@@ -38,6 +38,7 @@ The program, `vergil-fixture-rust-app`, has thirteen subcommands:
 | `median NUMBERS...` | the median of the integers, rounded toward zero, an error for none |
 | `distinct [NUMBERS]...` | how many different integers were given, `0` for none |
 | `evens [NUMBERS]...` | how many of the integers are even, `0` for none |
+| `odds [NUMBERS]...` | how many of the integers are odd, `0` for none |
 | `mode NUMBERS...` | the most common of the integers, the smallest on a tie, an error for none |
 | `info` | the program's name and version as JSON |
 
