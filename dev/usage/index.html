@@ -197,6 +197,7 @@
     GitHub
   </div>
 </a>
+<a class="vrg-hub-link" href="https://vergil-project.github.io/docs/">Vergil project docs</a>
       </div>
     
   </nav>
@@ -313,6 +314,7 @@
     GitHub
   </div>
 </a>
+<a class="vrg-hub-link" href="https://vergil-project.github.io/docs/">Vergil project docs</a>
     </div>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -570,6 +572,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#odds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        odds
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#mode" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -758,6 +771,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#odds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        odds
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#mode" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -850,6 +874,10 @@
 <tr>
 <td><a href="#evens"><code>evens [NUMBERS]...</code></a></td>
 <td>how many of the integers are even</td>
+</tr>
+<tr>
+<td><a href="#odds"><code>odds [NUMBERS]...</code></a></td>
+<td>how many of the integers are odd</td>
 </tr>
 <tr>
 <td><a href="#mode"><code>mode NUMBERS...</code></a></td>
@@ -1010,6 +1038,15 @@ arguments it prints <code>0</code>.</p>
 <div class="highlight"><pre><span></span><code><span class="gp">$ </span>vergil-fixture-rust-app<span class="w"> </span>evens<span class="w"> </span><span class="m">2</span><span class="w"> </span>-4<span class="w"> </span><span class="m">7</span><span class="w"> </span><span class="m">9</span>
 <span class="go">2</span>
 <span class="gp">$ </span>vergil-fixture-rust-app<span class="w"> </span>evens
+<span class="go">0</span>
+</code></pre></div>
+<h2 id="odds">odds<a class="headerlink" href="#odds" title="Permanent link">&para;</a></h2>
+<p>Prints how many of the integers it was given are odd, which are 64-bit
+signed integers. Negative numbers need no <code>--</code>, so <code>-3</code> is odd, and with no
+arguments it prints <code>0</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="gp">$ </span>vergil-fixture-rust-app<span class="w"> </span>odds<span class="w"> </span><span class="m">2</span><span class="w"> </span>-3<span class="w"> </span><span class="m">7</span><span class="w"> </span><span class="m">9</span>
+<span class="go">3</span>
+<span class="gp">$ </span>vergil-fixture-rust-app<span class="w"> </span>odds
 <span class="go">0</span>
 </code></pre></div>
 <h2 id="mode">mode<a class="headerlink" href="#mode" title="Permanent link">&para;</a></h2>
